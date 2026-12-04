@@ -2,7 +2,7 @@
 
 Keep your preferred Windows display scale and bring the bottom of an oversized Codex window back above the taskbar. Codex Window Fit is a free, independent Windows tray utility. It also recognizes the packaged ChatGPT Classic main window.
 
-This project was prompted by an [80-year-old Codex user's accessibility report](https://github.com/openai/codex/issues/53027#issuecomment-7402489125). Nobody should have to choose between being able to read an application and being able to use it.
+This workaround grew out of a [community investigation of window sizing at 150% and 175% display scaling](https://github.com/openai/codex/issues/53027#issuecomment-7402489125). It aims to keep Codex usable at the display scaling people need, without requiring them to repeatedly change their Windows settings.
 
 ## Download and run (Windows)
 
