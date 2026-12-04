@@ -8,7 +8,7 @@ This project was prompted by an [80-year-old Codex user's accessibility report](
 
 ### 1. Download the program
 
-**[Download CodexWindowFit.exe (15 KB)](https://github.com/h1027-oi/CodexWindowFit/raw/refs/heads/main/dist/CodexWindowFit.exe)**
+**[Download CodexWindowFit.exe (15 KB)](https://github.com/h1027-oi/CodexWindowFit/releases/download/v0.1.0-beta/CodexWindowFit.exe)**
 
 Click the link above. If your browser asks where to save the file, choose **Downloads**, then **Save**.
 
