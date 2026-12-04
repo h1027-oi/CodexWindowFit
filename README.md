@@ -92,7 +92,7 @@ The original PowerShell experiment found that an ordinary resize left a 780-pixe
 
 ## Acknowledgements
 
-Developed with assistance from ChatGPT and Codex. Special thanks to the community members whose detailed bug reports and experiments made this project possible.
+Built by OpenAI's models, with human direction and independent verification. Special thanks to the community members whose detailed bug reports and experiments made this project possible.
 
 This is an independent community project, not an official OpenAI product.
 
