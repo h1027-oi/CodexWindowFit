@@ -88,4 +88,16 @@ The production source is in [Windows.cs](src/Windows.cs) and [Tray.cs](src/Tray.
 
 The original PowerShell experiment found that an ordinary resize left a 780-pixel window extending below a 752-pixel work area. Adding `SWP_NOSENDCHANGING` to `SetWindowPos` allowed the window to fit. Changing the window once was not enough: switching away and back could make the client reassert its minimum. This utility therefore uses the same call and checks for renewed overflow, with a retry limit to avoid fighting the application indefinitely. [Original issue](https://github.com/openai/codex/issues/53027) · [Portable-monitor measurements](https://github.com/openai/codex/issues/53027#issuecomment-7210160963) · [Accessibility report at 150% and 175%](https://github.com/openai/codex/issues/53027#issuecomment-7402489125)
 
+## Acknowledgements
+
+Built collaboratively by a human, ChatGPT, and Codex:
+
+- **Human maintainer (@h1027-oi):** identified the accessibility problem, directed the project, ran the original PowerShell experiment, independently tested the utility on a second Windows machine, and oversaw the release preparation.
+- **ChatGPT (GPT):** proposed and wrote the initial PowerShell proof of concept using `SWP_NOSENDCHANGING`, helped interpret the measurements, specified the utility's requirements, reviewed the implementation and test report, and improved the user documentation.
+- **Codex (Astra):** implemented the Windows tray utility, built the executable, carried out the instrumented Windows hardware and regression tests, and prepared the source code and technical documentation.
+
+Thanks also to the users who documented the issue, especially the [80-year-old community member](https://github.com/openai/codex/issues/53027#issuecomment-7402489125) whose careful high-DPI experiments motivated this project. Earlier portable-monitor investigations were assisted by Gemini, Claude, and ChatGPT.
+
+This is an independent community project, not an official OpenAI product.
+
 OpenAI makes remarkably capable coding agents. We sincerely encourage OpenAI to use them. Our preferred long-term solution is an official client that does not need this workaround. We look forward to archiving this repository.
